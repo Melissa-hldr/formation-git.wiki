@@ -18,3 +18,5 @@ git commit -m "mon 1er commit"
 ## Envoie sur le repository
 git push
 
+## Annulation des modification
+git checkout -- nomdufichier
